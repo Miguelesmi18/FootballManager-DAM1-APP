@@ -1,49 +1,48 @@
-# ⚽ Football Manager - DAM 1 
+# Football Manager
 
-¡Bienvenido al proyecto **Football Manager**! Una aplicación multiplataforma diseñada para gestionar equipos, jugadores y estadísticas de liga, integrando programación en Java y una interfaz web dinámica.
+> Gestor de una liga de fútbol femenino de 1.º de DAM: app en Java con login por roles y una web que muestra plantillas, resultados y clasificación a partir de JSON.
 
-## 👥 Equipo de Desarrollo
-* **Borja D.**
-* **Miguel C.**
+> **Proyecto en pareja.**
+
+![Estado](https://img.shields.io/badge/estado-Terminado-1F6BFF?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white&style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white&style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=flat-square)
+
+![Captura de Football Manager](docs/captura.webp)
+
+## Qué hace
+
+Gestor de una liga de fútbol femenino de 1.º de DAM: app en Java con login por roles y una web que muestra plantillas, resultados y clasificación a partir de JSON.
+
+## Tecnologías
+
+Java · HTML · CSS · JavaScript · JSON · Figma
+
+## Cómo ejecutarlo
+
+```bash
+# App Java (JDK 17 o superior):
+git clone https://github.com/Miguelesmi18/FootballManager-DAM1-APP.git
+# abre la carpeta "Football Manager" en IntelliJ IDEA y ejecuta src/Main.java
+# Web:
+git clone https://github.com/Miguelesmi18/Web-Football-Manager.git
+# sírvela con un servidor local (p. ej. python3 -m http.server) y abre index.html
+```
+
+## Qué hice yo
+
+- Mi parte: participé en todo el proyecto; en la app Java programé las clases Persona, Jugador y Entrenador.
+- App de consola en Java con login por roles (administrador y gestor de equipos): altas, consultas, simulación de liga y datos guardados en ficheros.
+- Web en HTML, CSS y JavaScript que genera la plantilla, los resultados y la clasificación a partir de JSON.
+
+## Estado
+
+Terminado · 2025–26
 
 ---
 
-## 🚀 Sobre el Proyecto
-Este proyecto es una **Infoexperiencia** que permite a los usuarios gestionar su propio club de fútbol. Los datos se gestionan de forma persistente mediante archivos **JSON** y se visualizan de forma creativa tanto en la aplicación Java como en la web.
-
-### 🛠️ Tecnologías utilizadas:
-* **Java (JDK 17/21):** Lógica de negocio y gestión de POO en IntelliJ IDEA.
-* **HTML5 / CSS3 (Grid & Flexbox):** Maquetación de la interfaz web.
-* **JavaScript:** Carga dinámica de datos mediante `fetch` de archivos JSON.
-* **Figma:** Prototipado de alta fidelidad y sistema de diseño.
-* **Git/GitHub:** Control de versiones y trabajo colaborativo.
-
----
-
-## 🎨 Identidad Visual
-Hemos definido una paleta de colores basada en elementos reales del fútbol para mejorar la inmersión:
-* **🔴 Rojo Coral (#FF5F58):** Acciones críticas y alertas.
-* **🟢 Verde Campo (#BCE190):** Indicadores positivos y progreso.
-* **🌑 Gris Profundo (#3D4142):** Fondo principal para reducir fatiga visual.
-* **🍦 Crema Hueso (#E3DDD3):** Tipografía principal para mejor contraste.
-
-**Tipografías:** `Montserrat` (Títulos) y `Roboto` (Datos y estadísticas).
-
----
-
-## 🗺️ Mapa de Navegación (Prototipo)
-El proyecto cuenta con un flujo de usuario optimizado:
-1. **Landing Page:** Noticias y próximos partidos.
-2. **Plantillas:** Visualización de jugadores con datos del JSON.
-3. **Clasificación:** Tabla dinámica de posiciones.
-4. **Formulario de Alta:** Registro de nuevos jugadores/entrenadores con validación.
-
-> 🔗 [Enlace a nuestro Prototipo en Figma](https://www.figma.com/make/I0UoSd8ZZ594t75O6IE8o5/Football-League-Website-Home-Page?t=150Jiv3OYiybf4a9-1)
-
----
-
-## 📂 Estructura del Repositorio
-* `/src`: Código fuente de Java (Clases, Modelos, Lógica).
-* `/web`: Archivos de la página web (HTML, CSS, JS).
-* `/data`: Archivos JSON de base de dades.
-* `/assets`: Recursos multimedia (logos, fotos de jugadores, iconos).
+Hecho por **Miguel Martínez Costa** · [Portafolio](https://miguelesmi18.github.io/#proyectos/football-manager) · [LinkedIn](https://www.linkedin.com/in/miguel-martinez-costa-6265662ba)
